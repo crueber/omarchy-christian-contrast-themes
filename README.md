@@ -24,14 +24,14 @@ Install directly with Omarchy:
 
 ```sh
 omarchy theme install https://github.com/crueber/omarchy-christian-contrast-themes
-omarchy theme set "Christian Contrast"
+omarchy theme set "Christian Contrast Themes"
 ```
 
 Or install from a local clone:
 
 ```sh
-ln -sT "$PWD" ~/.config/omarchy/themes/christian-contrast
-omarchy theme set "Christian Contrast"
+ln -sT "$PWD" ~/.config/omarchy/themes/christian-contrast-themes
+omarchy theme set "Christian Contrast Themes"
 ```
 
 To choose a scene, press `Super + Ctrl + Space`. To switch to the next scene, run:
